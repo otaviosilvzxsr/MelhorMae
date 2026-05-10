@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Para a Melhor Mãe ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+            text-align: center;
+        }
+
+        section {
+            padding: 80px 20px;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: 1s;
+        }
+
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        button {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 10px;
+            background: pink;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <section class="show">
+        <h1>Feliz Dia das Mães 💖</h1>
+        <p>Fiz isso para você ver o passado e tudo o que passamos</p>
+        <button onclick="scrollToNext()">Venha Ver</button>
+    </section>
+
+    <!-- MOMENTO 1 -->
+    <section>
+        <h1>Lembra desse momento?</h1>
+        <p>26 de 2016 🎄</p>
+        <img src="imgg.jpeg">
+    </section>
+
+    <!-- MOMENTO 2 -->
+    <section>
+        <h1>Talvez você não lembre</h1>
+        <p>8 de janeiro de 2018</p>
+        <img src="img.jpeg">
+    </section>
+
+    <!-- MOMENTO 3 -->
+    <section>
+        <h1>Um momento mais recente</h1>
+        <p>Natal de 2022</p>
+        <img src="imagens.jpeg">
+    </section>
+
+    <!-- MOMENTO 4 -->
+    <section>
+        <h1>Parece que foi ontem</h1>
+        <p>Natal de 2023</p>
+        <img height="165" width="100" src="imggggg.jpeg">
+    </section>
+
+    <!-- MOMENTO 5 -->
+    <section>
+        <h1>E a mais recente</h1>
+        <p>1 De Janeiro De 2026</p>
+        <img height="165" width="100" src="img 2026 2.png">
+    </section>
+
+    <!-- FINAL -->
+    <section>
+        <h1>Obrigado por tudo, mãe ❤️</h1>
+        <p>
+            Isso foi curto mas mesmo que eu não fale sempre, eu quero que você saiba o quanto eu te amo.
+            Você sempre esteve ao meu lado, em todos os momentos.
+            Essas lembranças são só um pedaço pelo oq vc ja passou,todos nós te amamos,
+            Você é a pessoa mais importante da minha vida.❤️❤️❤️
+        </p>
+    </section>
+
+    <script>
+        function scrollToNext() {
+            window.scrollBy({
+                top: window.innerHeight,
+                behavior: "smooth"
+            });
+        }
+
+        const sections = document.querySelectorAll("section");
+
+        window.addEventListener("scroll", () => {
+            sections.forEach(sec => {
+                const top = sec.getBoundingClientRect().top;
+                if (top < window.innerHeight - 100) {
+                    sec.classList.add("show");
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
